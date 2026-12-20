@@ -11,25 +11,34 @@
             "role": "lead"
         }
     ],
-    "version": "1.0.0alpha1",
-    "time": "2020-10-27",
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://horde-satis.maintaina.com"
-        }
-    ],
+    "time": "2026-12-19",
+    "repositories": [],
     "require": {
-        "horde/horde-installer-plugin": "dev-master",
-        "php": "^5.3"
+        "horde/horde-installer-plugin": "^3 || ^2",
+        "php": "^8"
     },
+    "require-dev": {},
     "suggest": {},
     "autoload": {
-        "psr-0": {
-            "Luxor": "lib/"
+        "classmap": [
+            "lib/"
+        ],
+        "psr-4": {
+            "Horde\\Luxor\\": "src/"
         }
     },
+    "autoload-dev": {},
     "bin": [
         "bin/luxor-indexer"
-    ]
+    ],
+    "config": {
+        "allow-plugins": {
+            "horde/horde-installer-plugin": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-FRAMEWORK_6_1": "1.x-dev"
+        }
+    }
 }
